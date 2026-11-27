@@ -1,0 +1,3190 @@
+{
+ "version": 1,
+ "timezone": "Europe/Paris",
+ "posts": [
+  {
+   "id": "story-11-30-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-11-30T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-11-30/story-11-30-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "tt-1130-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-11-30T18:30:00+01:00",
+   "text": "Cyber Monday : tu as commandé quoi, déjà ? Dans Xmas Gift, chaque cadeau réservé peut être marqué « acheté ». Tu sais ce qui est fait et ce qui reste. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #cybermonday #cadeaudenoel #listedenoel",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-11-30/tt-1130.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Cyber Monday : tu as commandé quoi ?"
+    }
+   },
+   "title": "Cyber Monday : tu as commandé quoi ?"
+  },
+  {
+   "id": "tt-1130-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-11-30T18:30:00+01:00",
+   "text": "Cyber Monday : tu as commandé quoi, déjà ? Dans Xmas Gift, chaque cadeau réservé peut être marqué « acheté ». Tu sais ce qui est fait et ce qui reste.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-11-30/tt-1130.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-11-30-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-11-30T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-11-30/story-11-30-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-01-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-01T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-01/story-12-01-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1201-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-01T18:30:00+01:00",
+   "text": "1er décembre. Ce soir, crée ta famille dans Xmas Gift et envoie le code d'invitation : chacun rejoint avec ce code, fait sa liste, et les autres réservent en secret.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-01/reel-1201.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1201-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-01T18:30:00+01:00",
+   "text": "1er décembre. Ce soir, crée ta famille dans Xmas Gift et envoie le code d'invitation : chacun rejoint avec ce code, fait sa liste, et les autres réservent en secret. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-01/reel-1201.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Ce soir, envoie ce code à ta famille"
+    }
+   },
+   "title": "Ce soir, envoie ce code à ta famille"
+  },
+  {
+   "id": "reel-1201-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-01T18:30:00+01:00",
+   "text": "1er décembre. Ce soir, crée ta famille dans Xmas Gift et envoie le code d'invitation : chacun rejoint avec ce code, fait sa liste, et les autres réservent en secret.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-01/reel-1201.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-01-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-01T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-01/story-12-01-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c1-5-regles-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-02T12:30:00+01:00",
+   "text": "5 règles pour une liste de Noël qu'on ne peut pas rater : une photo, le lien, les détails (taille, couleur), des étoiles, et des prix pour tous les budgets. Enregistre ce post avant de faire la tienne.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-1.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (1/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-2.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (2/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-3.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (3/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-4.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (4/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-5.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (5/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-6.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (6/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-7.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (7/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-8.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (8/8)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c1-5-regles-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-02T12:30:00+01:00",
+   "text": "5 règles pour une liste de Noël qu'on ne peut pas rater : une photo, le lien, les détails (taille, couleur), des étoiles, et des prix pour tous les budgets. Enregistre ce post avant de faire la tienne.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-1.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (1/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-2.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (2/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-3.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (3/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-4.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (4/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-5.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (5/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-6.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (6/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-7.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (7/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-8.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (8/8)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-02-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-02T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/story-12-02-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c1-5-regles-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-02T18:30:00+01:00",
+   "text": "5 règles pour une liste de Noël qu'on ne peut pas rater : une photo, le lien, les détails (taille, couleur), des étoiles, et des prix pour tous les budgets. Enregistre ce post avant de faire la tienne. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-1.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (1/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-2.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (2/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-3.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (3/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-4.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (4/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-5.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (5/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-6.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (6/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-7.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (7/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/c1-5-regles-8.jpg",
+      "metadata": {
+       "altText": "5 règles pour une liste de Noël parfaite (8/8)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "5 règles pour une liste de Noël parfaite"
+    }
+   },
+   "title": "5 règles pour une liste de Noël parfaite"
+  },
+  {
+   "id": "story-12-02-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-02T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-02/story-12-02-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-03-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-03T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-03/story-12-03-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1203-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-03T18:30:00+01:00",
+   "text": "On a tous dans la famille quelqu'un qui « ne veut rien ». Résultat : on devine, et on se trompe. Dans Xmas Gift, trois idées et une étoile suffisent pour que la famille sache quoi offrir. Identifie celui ou celle qui ne veut jamais rien.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-03/reel-1203.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1203-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-03T18:30:00+01:00",
+   "text": "On a tous dans la famille quelqu'un qui « ne veut rien ». Résultat : on devine, et on se trompe. Dans Xmas Gift, trois idées et une étoile suffisent pour que la famille sache quoi offrir. Identifie celui ou celle qui ne veut jamais rien. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-03/reel-1203.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Celui qui dit « je veux rien »"
+    }
+   },
+   "title": "Celui qui dit « je veux rien »"
+  },
+  {
+   "id": "reel-1203-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-03T18:30:00+01:00",
+   "text": "On a tous dans la famille quelqu'un qui « ne veut rien ». Résultat : on devine, et on se trompe. Dans Xmas Gift, trois idées et une étoile suffisent pour que la famille sache quoi offrir. Identifie celui ou celle qui ne veut jamais rien.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-03/reel-1203.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-03-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-03T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-03/story-12-03-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-04-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-04T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-04/story-12-04-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1204-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-04T18:30:00+01:00",
+   "text": "Ta famille mélange iPhone et Android ? Pas de problème : Xmas Gift existe sur l'App Store, et en version web pour Android sur xmasgift-app.vercel.app. Même famille, mêmes listes, même réservation secrète.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-04/reel-1204.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1204-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-04T18:30:00+01:00",
+   "text": "Ta famille mélange iPhone et Android ? Pas de problème : Xmas Gift existe sur l'App Store, et en version web pour Android sur xmasgift-app.vercel.app. Même famille, mêmes listes, même réservation secrète. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-04/reel-1204.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Ta famille mélange iPhone et Android ?"
+    }
+   },
+   "title": "Ta famille mélange iPhone et Android ?"
+  },
+  {
+   "id": "reel-1204-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-04T18:30:00+01:00",
+   "text": "Ta famille mélange iPhone et Android ? Pas de problème : Xmas Gift existe sur l'App Store, et en version web pour Android sur xmasgift-app.vercel.app. Même famille, mêmes listes, même réservation secrète.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-04/reel-1204.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-04-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-04T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-04/story-12-04-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-05-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-05T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-05/story-12-05-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "tt-1205-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-05T18:00:00+01:00",
+   "text": "Tu vois un truc qui te plaît en magasin ? Prends-le en photo depuis Xmas Gift : il arrive sur ta liste, et ta famille voit exactement de quoi tu parles. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-05/tt-1205.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Vu en magasin ? Photo, ajouté."
+    }
+   },
+   "title": "Vu en magasin ? Photo, ajouté."
+  },
+  {
+   "id": "tt-1205-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-05T18:00:00+01:00",
+   "text": "Tu vois un truc qui te plaît en magasin ? Prends-le en photo depuis Xmas Gift : il arrive sur ta liste, et ta famille voit exactement de quoi tu parles.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-05/tt-1205.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-05-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-05T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-05/story-12-05-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-06-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-06T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-06/story-12-06-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1206-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-06T18:00:00+01:00",
+   "text": "Noël, ça coûte combien au final ? Dans Xmas Gift, « Mes réservations » additionne le prix de tout ce que tu as réservé. Tu vois ton budget avant de le dépasser.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-06/reel-1206.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1206-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-06T18:00:00+01:00",
+   "text": "Noël, ça coûte combien au final ? Dans Xmas Gift, « Mes réservations » additionne le prix de tout ce que tu as réservé. Tu vois ton budget avant de le dépasser. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-06/reel-1206.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Noël, ça coûte combien au final ?"
+    }
+   },
+   "title": "Noël, ça coûte combien au final ?"
+  },
+  {
+   "id": "reel-1206-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-06T18:00:00+01:00",
+   "text": "Noël, ça coûte combien au final ? Dans Xmas Gift, « Mes réservations » additionne le prix de tout ce que tu as réservé. Tu vois ton budget avant de le dépasser.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-06/reel-1206.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-06-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-06T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-06/story-12-06-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-07-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-07T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-07/story-12-07-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "tt-1207-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-07T18:30:00+01:00",
+   "text": "Pas de mot de passe à retenir sur Xmas Gift : tu te connectes avec un code à 6 chiffres reçu par e-mail, ou avec Apple. Simple pour toute la famille. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-07/tt-1207.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Pas de mot de passe à retenir"
+    }
+   },
+   "title": "Pas de mot de passe à retenir"
+  },
+  {
+   "id": "tt-1207-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-07T18:30:00+01:00",
+   "text": "Pas de mot de passe à retenir sur Xmas Gift : tu te connectes avec un code à 6 chiffres reçu par e-mail, ou avec Apple. Simple pour toute la famille.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-07/tt-1207.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-07-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-07T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-07/story-12-07-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-08-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-08T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-08/story-12-08-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1208-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-08T18:30:00+01:00",
+   "text": "Mamie veut faire plaisir, mais ne sait plus trop ce que les petits-enfants aiment en ce moment. Dans Xmas Gift, elle ouvre leur liste, réserve en secret, et personne ne sait qui a pris quoi.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-08/reel-1208.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1208-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-08T18:30:00+01:00",
+   "text": "Mamie veut faire plaisir, mais ne sait plus trop ce que les petits-enfants aiment en ce moment. Dans Xmas Gift, elle ouvre leur liste, réserve en secret, et personne ne sait qui a pris quoi. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-08/reel-1208.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Mamie veut faire plaisir"
+    }
+   },
+   "title": "Mamie veut faire plaisir"
+  },
+  {
+   "id": "reel-1208-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-08T18:30:00+01:00",
+   "text": "Mamie veut faire plaisir, mais ne sait plus trop ce que les petits-enfants aiment en ce moment. Dans Xmas Gift, elle ouvre leur liste, réserve en secret, et personne ne sait qui a pris quoi.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-08/reel-1208.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-08-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-08T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-08/story-12-08-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c2-10-idees-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-09T12:30:00+01:00",
+   "text": "10 idées qu'on oublie toujours de mettre sur sa liste de Noël : une expérience, un abonnement, du temps ensemble, un coup de main… Enregistre ce post et ajoutes-en deux à ta liste ce soir.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-1.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (1/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-2.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (2/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-3.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (3/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-4.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (4/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-5.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (5/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-6.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (6/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-7.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (7/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-8.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (8/8)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c2-10-idees-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-09T12:30:00+01:00",
+   "text": "10 idées qu'on oublie toujours de mettre sur sa liste de Noël : une expérience, un abonnement, du temps ensemble, un coup de main… Enregistre ce post et ajoutes-en deux à ta liste ce soir.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-1.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (1/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-2.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (2/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-3.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (3/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-4.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (4/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-5.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (5/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-6.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (6/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-7.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (7/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-8.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (8/8)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-09-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-09T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/story-12-09-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c2-10-idees-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-09T18:30:00+01:00",
+   "text": "10 idées qu'on oublie toujours de mettre sur sa liste de Noël : une expérience, un abonnement, du temps ensemble, un coup de main… Enregistre ce post et ajoutes-en deux à ta liste ce soir. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-1.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (1/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-2.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (2/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-3.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (3/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-4.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (4/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-5.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (5/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-6.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (6/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-7.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (7/8)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/c2-10-idees-8.jpg",
+      "metadata": {
+       "altText": "10 idées qu'on oublie sur sa liste (8/8)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "10 idées qu'on oublie sur sa liste"
+    }
+   },
+   "title": "10 idées qu'on oublie sur sa liste"
+  },
+  {
+   "id": "story-12-09-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-09T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-09/story-12-09-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-10-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-10T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-10/story-12-10-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1210-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-10T18:30:00+01:00",
+   "text": "Ta sœur vient d'ajouter des idées à sa liste ? Xmas Gift t'envoie une notification. Tu réserves pendant que c'est encore libre, et elle n'en sait rien.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-10/reel-1210.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1210-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-10T18:30:00+01:00",
+   "text": "Ta sœur vient d'ajouter des idées à sa liste ? Xmas Gift t'envoie une notification. Tu réserves pendant que c'est encore libre, et elle n'en sait rien. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-10/reel-1210.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Nouvelle idée sur sa liste ? Tu le sais."
+    }
+   },
+   "title": "Nouvelle idée sur sa liste ? Tu le sais."
+  },
+  {
+   "id": "reel-1210-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-10T18:30:00+01:00",
+   "text": "Ta sœur vient d'ajouter des idées à sa liste ? Xmas Gift t'envoie une notification. Tu réserves pendant que c'est encore libre, et elle n'en sait rien.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-10/reel-1210.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-10-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-10T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-10/story-12-10-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-11-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-11T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-11/story-12-11-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1211-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-11T18:30:00+01:00",
+   "text": "J-14. Ce week-end, fais le point : les listes sont faites ? Les cadeaux réservés ? Les achats lancés ? Dans Xmas Gift, toute la famille est au même endroit, avec le compte à rebours.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-11/reel-1211.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1211-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-11T18:30:00+01:00",
+   "text": "J-14. Ce week-end, fais le point : les listes sont faites ? Les cadeaux réservés ? Les achats lancés ? Dans Xmas Gift, toute la famille est au même endroit, avec le compte à rebours. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-11/reel-1211.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "J-14 : le point du week-end"
+    }
+   },
+   "title": "J-14 : le point du week-end"
+  },
+  {
+   "id": "reel-1211-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-11T18:30:00+01:00",
+   "text": "J-14. Ce week-end, fais le point : les listes sont faites ? Les cadeaux réservés ? Les achats lancés ? Dans Xmas Gift, toute la famille est au même endroit, avec le compte à rebours.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-11/reel-1211.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-11-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-11T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-11/story-12-11-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-12-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-12T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-12/story-12-12-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "tt-1212-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-12T18:00:00+01:00",
+   "text": "Tu as réservé un cadeau et tu changes d'avis ? Dans Xmas Gift, tu annules ta réservation : l'idée redevient libre pour les autres, et le destinataire ne voit rien. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-12/tt-1212.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Tu changes d'avis ? Annule."
+    }
+   },
+   "title": "Tu changes d'avis ? Annule."
+  },
+  {
+   "id": "tt-1212-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-12T18:00:00+01:00",
+   "text": "Tu as réservé un cadeau et tu changes d'avis ? Dans Xmas Gift, tu annules ta réservation : l'idée redevient libre pour les autres, et le destinataire ne voit rien.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-12/tt-1212.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-12-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-12T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-12/story-12-12-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-13-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-13T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-13/story-12-13-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1213-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-13T18:00:00+01:00",
+   "text": "Les listes de Noël qu'on voit dans chaque famille : celle de 40 idées, la vide, « un livre » (lequel ?), celle écrite le 23 au soir… et la parfaite. Dis en commentaire laquelle tu fais.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-13/reel-1213.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1213-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-13T18:00:00+01:00",
+   "text": "Les listes de Noël qu'on voit dans chaque famille : celle de 40 idées, la vide, « un livre » (lequel ?), celle écrite le 23 au soir… et la parfaite. Dis en commentaire laquelle tu fais. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-13/reel-1213.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Les listes qu'on voit dans chaque famille"
+    }
+   },
+   "title": "Les listes qu'on voit dans chaque famille"
+  },
+  {
+   "id": "reel-1213-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-13T18:00:00+01:00",
+   "text": "Les listes de Noël qu'on voit dans chaque famille : celle de 40 idées, la vide, « un livre » (lequel ?), celle écrite le 23 au soir… et la parfaite. Dis en commentaire laquelle tu fais.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-13/reel-1213.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-13-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-13T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-13/story-12-13-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-14-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-14T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-14/story-12-14-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "tt-1214-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-14T18:30:00+01:00",
+   "text": "Pas encore de liste à 11 jours de Noël ? Mets trois idées ce soir dans Xmas Gift, et une étoile sur ta préférée. Ta famille aura de quoi réserver. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-14/tt-1214.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Pas de liste à J-11 ? Trois idées suffisent."
+    }
+   },
+   "title": "Pas de liste à J-11 ? Trois idées suffisent."
+  },
+  {
+   "id": "tt-1214-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-14T18:30:00+01:00",
+   "text": "Pas encore de liste à 11 jours de Noël ? Mets trois idées ce soir dans Xmas Gift, et une étoile sur ta préférée. Ta famille aura de quoi réserver.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-14/tt-1214.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-14-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-14T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-14/story-12-14-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-15-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-15T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-15/story-12-15-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1215-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-15T18:30:00+01:00",
+   "text": "Pas d'idée de cadeau à J-10 ? Ouvre la liste de la personne dans Xmas Gift : ce qui est encore libre, personne ne l'a pris. Tu réserves, et zéro risque de doublon.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-15/reel-1215.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1215-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-15T18:30:00+01:00",
+   "text": "Pas d'idée de cadeau à J-10 ? Ouvre la liste de la personne dans Xmas Gift : ce qui est encore libre, personne ne l'a pris. Tu réserves, et zéro risque de doublon. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-15/reel-1215.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Pas d'idée à J-10 ?"
+    }
+   },
+   "title": "Pas d'idée à J-10 ?"
+  },
+  {
+   "id": "reel-1215-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-15T18:30:00+01:00",
+   "text": "Pas d'idée de cadeau à J-10 ? Ouvre la liste de la personne dans Xmas Gift : ce qui est encore libre, personne ne l'a pris. Tu réserves, et zéro risque de doublon.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-15/reel-1215.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-15-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-15T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-15/story-12-15-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c3-checklist-j9-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-16T12:30:00+01:00",
+   "text": "J-9 : la checklist des cadeaux de Noël. Chacun a sa liste, tout est réservé, les achats sont cochés, le gros cadeau est financé, le budget est suivi, le papier cadeau est prêt. Enregistre-la et coche au fur et à mesure.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-1.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (1/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-2.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (2/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-3.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (3/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-4.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (4/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-5.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (5/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-6.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (6/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-7.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (7/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-8.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (8/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-9.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (9/9)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "post",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c3-checklist-j9-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-16T12:30:00+01:00",
+   "text": "J-9 : la checklist des cadeaux de Noël. Chacun a sa liste, tout est réservé, les achats sont cochés, le gros cadeau est financé, le budget est suivi, le papier cadeau est prêt. Enregistre-la et coche au fur et à mesure.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-1.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (1/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-2.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (2/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-3.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (3/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-4.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (4/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-5.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (5/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-6.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (6/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-7.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (7/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-8.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (8/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-9.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (9/9)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "post"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-16-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-16T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/story-12-16-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "c3-checklist-j9-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-16T18:30:00+01:00",
+   "text": "J-9 : la checklist des cadeaux de Noël. Chacun a sa liste, tout est réservé, les achats sont cochés, le gros cadeau est financé, le budget est suivi, le papier cadeau est prêt. Enregistre-la et coche au fur et à mesure. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-1.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (1/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-2.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (2/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-3.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (3/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-4.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (4/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-5.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (5/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-6.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (6/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-7.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (7/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-8.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (8/9)"
+      }
+     }
+    },
+    {
+     "image": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/c3-checklist-j9-9.jpg",
+      "metadata": {
+       "altText": "J-9 : la checklist des cadeaux (9/9)"
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "J-9 : la checklist des cadeaux"
+    }
+   },
+   "title": "J-9 : la checklist des cadeaux"
+  },
+  {
+   "id": "story-12-16-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-16T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-16/story-12-16-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-17-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-17T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-17/story-12-17-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1217-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-17T18:30:00+01:00",
+   "text": "Le cadeau acheté en octobre, caché si bien que tu l'as oublié… et racheté en décembre. Dans « Mes réservations », Xmas Gift garde tout ce que tu as réservé et acheté. Identifie la personne qui cache tout trop bien.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-17/reel-1217.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1217-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-17T18:30:00+01:00",
+   "text": "Le cadeau acheté en octobre, caché si bien que tu l'as oublié… et racheté en décembre. Dans « Mes réservations », Xmas Gift garde tout ce que tu as réservé et acheté. Identifie la personne qui cache tout trop bien. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-17/reel-1217.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Le cadeau caché depuis octobre"
+    }
+   },
+   "title": "Le cadeau caché depuis octobre"
+  },
+  {
+   "id": "reel-1217-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-17T18:30:00+01:00",
+   "text": "Le cadeau acheté en octobre, caché si bien que tu l'as oublié… et racheté en décembre. Dans « Mes réservations », Xmas Gift garde tout ce que tu as réservé et acheté. Identifie la personne qui cache tout trop bien.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-17/reel-1217.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-17-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-17T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-17/story-12-17-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-18-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-18T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-18/story-12-18-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1218-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-18T18:30:00+01:00",
+   "text": "J-7. C'est le dernier week-end avant Noël pour les achats. Ouvre les listes dans Xmas Gift, réserve ce qui est encore libre, et laisse l'app te rappeler à J-2.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-18/reel-1218.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1218-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-18T18:30:00+01:00",
+   "text": "J-7. C'est le dernier week-end avant Noël pour les achats. Ouvre les listes dans Xmas Gift, réserve ce qui est encore libre, et laisse l'app te rappeler à J-2. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-18/reel-1218.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "J-7 : dernier week-end"
+    }
+   },
+   "title": "J-7 : dernier week-end"
+  },
+  {
+   "id": "reel-1218-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-18T18:30:00+01:00",
+   "text": "J-7. C'est le dernier week-end avant Noël pour les achats. Ouvre les listes dans Xmas Gift, réserve ce qui est encore libre, et laisse l'app te rappeler à J-2.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-18/reel-1218.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-18-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-18T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-18/story-12-18-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-19-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-19T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-19/story-12-19-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "tt-1219-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-19T18:00:00+01:00",
+   "text": "Tout est acheté, place à l'emballage. Ce paquet, c'est pour qui déjà ? Dans « Mes réservations », chaque cadeau est rangé sous la liste de la personne. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-19/tt-1219.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Ce paquet, c'est pour qui ?"
+    }
+   },
+   "title": "Ce paquet, c'est pour qui ?"
+  },
+  {
+   "id": "tt-1219-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-19T18:00:00+01:00",
+   "text": "Tout est acheté, place à l'emballage. Ce paquet, c'est pour qui déjà ? Dans « Mes réservations », chaque cadeau est rangé sous la liste de la personne.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-19/tt-1219.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-19-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-19T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-19/story-12-19-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-20-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-20T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-20/story-12-20-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1220-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-20T18:00:00+01:00",
+   "text": "Dans 5 jours, quelqu'un ouvre ton cadeau. Il ne sait pas ce que c'est, ni que c'est toi qui l'as choisi. C'est exactement ça que Xmas Gift protège : la surprise.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-20/reel-1220.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1220-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-20T18:00:00+01:00",
+   "text": "Dans 5 jours, quelqu'un ouvre ton cadeau. Il ne sait pas ce que c'est, ni que c'est toi qui l'as choisi. C'est exactement ça que Xmas Gift protège : la surprise. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-20/reel-1220.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Dans 5 jours, quelqu'un ouvre ton cadeau"
+    }
+   },
+   "title": "Dans 5 jours, quelqu'un ouvre ton cadeau"
+  },
+  {
+   "id": "reel-1220-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-20T18:00:00+01:00",
+   "text": "Dans 5 jours, quelqu'un ouvre ton cadeau. Il ne sait pas ce que c'est, ni que c'est toi qui l'as choisi. C'est exactement ça que Xmas Gift protège : la surprise.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-20/reel-1220.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-20-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-20T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-20/story-12-20-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-21-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-21T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-21/story-12-21-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-21-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-21T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-21/story-12-21-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-22-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-22T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-22/story-12-22-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1222-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-22T18:30:00+01:00",
+   "text": "J-3 et il manque encore un cadeau ? S'il est trop cher pour une seule personne, offrez-le à plusieurs dans Xmas Gift : chacun met sa part, sans tableur.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-22/reel-1222.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1222-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-22T18:30:00+01:00",
+   "text": "J-3 et il manque encore un cadeau ? S'il est trop cher pour une seule personne, offrez-le à plusieurs dans Xmas Gift : chacun met sa part, sans tableur. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-22/reel-1222.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "J-3 : il manque un cadeau ?"
+    }
+   },
+   "title": "J-3 : il manque un cadeau ?"
+  },
+  {
+   "id": "reel-1222-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-22T18:30:00+01:00",
+   "text": "J-3 et il manque encore un cadeau ? S'il est trop cher pour une seule personne, offrez-le à plusieurs dans Xmas Gift : chacun met sa part, sans tableur.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-22/reel-1222.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-22-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-22T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-22/story-12-22-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-23-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-23T17:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-23/story-12-23-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1223-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-23T18:30:00+01:00",
+   "text": "J-2. Sous le sapin, personne ne sait ce qui l'attend. Dans Xmas Gift, même sur ta propre liste, tu ne vois jamais ce qui a été réservé ni par qui. La surprise tient jusqu'au bout.\n\nGratuit sur iPhone : lien en bio.\nSur Android : xmasgift-app.vercel.app\n\n#listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-23/reel-1223.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1223-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-23T18:30:00+01:00",
+   "text": "J-2. Sous le sapin, personne ne sait ce qui l'attend. Dans Xmas Gift, même sur ta propre liste, tu ne vois jamais ce qui a été réservé ni par qui. La surprise tient jusqu'au bout. Gratuit sur iPhone (App Store : Xmas Gift). Sur Android : xmasgift-app.vercel.app #listedenoel #cadeaudenoel #noelenfamille",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-23/reel-1223.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "J-2 : personne ne sait"
+    }
+   },
+   "title": "J-2 : personne ne sait"
+  },
+  {
+   "id": "reel-1223-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-23T18:30:00+01:00",
+   "text": "J-2. Sous le sapin, personne ne sait ce qui l'attend. Dans Xmas Gift, même sur ta propre liste, tu ne vois jamais ce qui a été réservé ni par qui. La surprise tient jusqu'au bout.\n\nGratuit sur iPhone : https://apps.apple.com/app/apple-store/id6825335095?pt=128809820&ct=facebook&mt=8\nSur Android : xmasgift-app.vercel.app",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-23/reel-1223.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-23-5",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-23T20:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-23/story-12-23-5.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1224-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-24T11:00:00+01:00",
+   "text": "Ce soir, c'est le réveillon. Les listes ont fait leur travail, place aux surprises. Joyeux réveillon à toi et à ta famille.\n\n#reveillon #noelenfamille #joyeuxnoel",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-24/reel-1224.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1224-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-24T11:00:00+01:00",
+   "text": "Ce soir, c'est le réveillon. Les listes ont fait leur travail, place aux surprises. Joyeux réveillon à toi et à ta famille. #reveillon #noelenfamille #joyeuxnoel",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-24/reel-1224.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Joyeux réveillon"
+    }
+   },
+   "title": "Joyeux réveillon"
+  },
+  {
+   "id": "reel-1224-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-24T11:00:00+01:00",
+   "text": "Ce soir, c'est le réveillon. Les listes ont fait leur travail, place aux surprises. Joyeux réveillon à toi et à ta famille.",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-24/reel-1224.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-24-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-24T16:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-24/story-12-24-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1225-ig",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-25T10:00:00+01:00",
+   "text": "Joyeux Noël ! On espère zéro doublon sous ton sapin. Merci à toutes les familles qui ont essayé Xmas Gift cette année.\n\n#joyeuxnoel #noelenfamille #noel",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-25/reel-1225.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "reel-1225-tt",
+   "channelId": "6af4aed162b70b94b0f8ff2f",
+   "service": "tiktok",
+   "dueAt": "2026-12-25T10:00:00+01:00",
+   "text": "Joyeux Noël ! On espère zéro doublon sous ton sapin. Merci à toutes les familles qui ont essayé Xmas Gift cette année. #joyeuxnoel #noelenfamille #noel",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-25/reel-1225.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "tiktok": {
+     "title": "Joyeux Noël"
+    }
+   },
+   "title": "Joyeux Noël"
+  },
+  {
+   "id": "reel-1225-fb",
+   "channelId": "6b097f548541f09ecbc13ce1",
+   "service": "facebook",
+   "dueAt": "2026-12-25T10:00:00+01:00",
+   "text": "Joyeux Noël ! On espère zéro doublon sous ton sapin. Merci à toutes les familles qui ont essayé Xmas Gift cette année.",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-25/reel-1225.mp4",
+      "metadata": {
+       "thumbnailOffset": 1500
+      }
+     }
+    }
+   ],
+   "metadata": {
+    "facebook": {
+     "type": "reel"
+    }
+   },
+   "title": null
+  },
+  {
+   "id": "story-12-25-1a3",
+   "channelId": "6af4ae9062b70b94b0f8f9c8",
+   "service": "instagram",
+   "dueAt": "2026-12-25T11:00:00+01:00",
+   "text": "",
+   "assets": [
+    {
+     "video": {
+      "url": "https://nicolascharin13-commits.github.io/xmasgift-media/2026-12-25/story-12-25-1a3.mp4"
+     }
+    }
+   ],
+   "metadata": {
+    "instagram": {
+     "type": "story",
+     "shouldShareToFeed": false
+    }
+   },
+   "title": null
+  }
+ ]
+}
